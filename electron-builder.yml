@@ -1,0 +1,36 @@
+appId: com.xinge.kefu
+productName: 信鸽
+asar: true
+asarUnpack: "**/*.{node,dll}"
+npmRebuild: false
+buildDependenciesFromSource: false
+electronVersion: 26.6.10
+electronDist: D:\Users\29689\Documents\deepseek-harness\default-workspace\ChatGPT-On-CS-1.4.5\node_modules\electron\dist
+compression: normal
+files:
+  - dist
+  - "!dist/**/*.map"
+  - node_modules
+  - package.json
+extraResources:
+  - "./assets/**"
+directories:
+  app: release/app
+  buildResources: assets
+  output: D:/Users/29689/Documents/deepseek-harness/default-workspace/.scratch/xinge-build
+win:
+  signAndEditExecutable: false
+  target:
+    - target: dir
+      arch:
+        - x64
+    - target: nsis
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  shortcutName: 信鸽
+  artifactName: "信鸽 ${version} 安装包.${ext}"

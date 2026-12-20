@@ -1,0 +1,45 @@
+# 依赖（体积巨大，不上传，别人 npm install 会自动生成）
+node_modules/
+
+# 打包产物 / 构建输出
+release/
+dist/
+build/
+out/
+
+# 大文件：绿色版目录与安装包（安装包走 GitHub Release 附件，不进仓库）
+win-unpacked*/
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.blockmap
+
+# 数据库与登录态（敏感，绝不上传）
+*.db
+*.db.*
+*.sqlite
+*.sqlite3
+sessions/
+session_*/
+cookies.json
+
+# 日志与临时文件
+*.log
+*.pid
+.scratch-*
+tmp/
+temp/
+
+# 环境变量与密钥
+.env
+.env.*
+*.key
+*.pem
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
